@@ -1,1 +1,2 @@
 # turboinput
+turboinputは、turbowarpでシンプルな入力モーダルを表示できる拡張機能です。
